@@ -7,11 +7,15 @@ const videoReveal = document.querySelector("#video-reveal");
 const videoPlayer = document.querySelector(".birthday-video");
 const audioPlayer = document.querySelector(".birthday-audio");
 const liveMessage = document.querySelector("#live-message");
+const sceneButtons = document.querySelectorAll("[data-scene]");
+const memoryBalloons = document.querySelectorAll(".memory-balloon");
 
 const scenes = {
   welcome: document.querySelector("#welcome-scene"),
   gift: document.querySelector("#gift-scene"),
   memories: document.querySelector("#memories-scene"),
+  letters: document.querySelector("#letters-scene"),
+  balloons: document.querySelector("#balloons-scene"),
 };
 
 giftButton.addEventListener("click", () => {
@@ -39,13 +43,35 @@ openCardButton.addEventListener("click", () => {
   liveMessage.textContent = "Your memory card is open.";
 });
 
+sceneButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const sceneName = button.dataset.scene;
+    showScene(sceneName);
+    liveMessage.textContent = `The ${sceneName} page is open.`;
+  });
+});
+
+memoryBalloons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const memory = document.getElementById(button.getAttribute("aria-controls"));
+    button.setAttribute("aria-expanded", "true");
+    button.classList.add("is-popped");
+    button.disabled = true;
+    button.querySelector(".memory-balloon-label").textContent = button.dataset.openLabel;
+
+    memory.hidden = false;
+    memory.querySelector("h3").focus();
+    liveMessage.textContent = `${memory.querySelector("h3").textContent} memory revealed.`;
+  });
+});
+
 videoButton.addEventListener("click", () => {
   const isOpen = videoButton.getAttribute("aria-expanded") === "true";
   videoButton.setAttribute("aria-expanded", String(!isOpen));
   videoReveal.hidden = isOpen;
   videoButton.querySelector("span:first-child").textContent = isOpen
-    ? "Here's a little surprise for you"
-    : "Hide the video";
+    ? "Watch a little piece of us"
+    : "Hide our little video";
 
   if (isOpen) {
     videoPlayer.pause();
@@ -57,6 +83,26 @@ videoButton.addEventListener("click", () => {
   }
 });
 
+videoPlayer.addEventListener("play", () => {
+  const startAudio = () => {
+    if (videoPlayer.paused || !audioPlayer.paused) {
+      return;
+    }
+
+    if (audioPlayer.readyState >= 1) {
+      audioPlayer.currentTime = videoPlayer.currentTime;
+      audioPlayer.play().catch(() => {
+        videoPlayer.pause();
+        liveMessage.textContent = "The soundtrack could not start. Try its audio controls.";
+      });
+    } else {
+      audioPlayer.addEventListener("loadedmetadata", startAudio, { once: true });
+    }
+  };
+
+  startAudio();
+});
+
 audioPlayer.addEventListener("play", () => {
   const startVideo = () => {
     if (audioPlayer.paused) {
@@ -64,10 +110,12 @@ audioPlayer.addEventListener("play", () => {
     }
 
     videoPlayer.currentTime = audioPlayer.currentTime;
-    videoPlayer.play().catch(() => {
-      audioPlayer.pause();
-      liveMessage.textContent = "The video could not start. Use the download link to watch it.";
-    });
+    if (videoPlayer.paused) {
+      videoPlayer.play().catch(() => {
+        audioPlayer.pause();
+        liveMessage.textContent = "The video could not start. Use the download link to watch it.";
+      });
+    }
   };
 
   if (videoPlayer.readyState >= 1) {
@@ -81,16 +129,28 @@ audioPlayer.addEventListener("pause", () => {
   videoPlayer.pause();
 });
 
+videoPlayer.addEventListener("pause", () => {
+  audioPlayer.pause();
+});
+
 audioPlayer.addEventListener("seeking", () => {
-  if (videoPlayer.readyState >= 1) {
+  if (videoPlayer.readyState >= 1 && Math.abs(videoPlayer.currentTime - audioPlayer.currentTime) > 0.25) {
     videoPlayer.currentTime = audioPlayer.currentTime;
   }
 });
 
-audioPlayer.addEventListener("timeupdate", () => {
-  if (!videoPlayer.paused && Math.abs(videoPlayer.currentTime - audioPlayer.currentTime) > 0.25) {
-    videoPlayer.currentTime = audioPlayer.currentTime;
+videoPlayer.addEventListener("seeking", () => {
+  if (audioPlayer.readyState >= 1 && Math.abs(audioPlayer.currentTime - videoPlayer.currentTime) > 0.25) {
+    audioPlayer.currentTime = videoPlayer.currentTime;
   }
+});
+
+videoPlayer.addEventListener("error", () => {
+  liveMessage.textContent = "The video could not be loaded. Use the download link to watch it.";
+});
+
+audioPlayer.addEventListener("error", () => {
+  liveMessage.textContent = "The soundtrack could not be loaded. Try the video controls or download the video.";
 });
 
 videoPlayer.addEventListener("ended", () => {

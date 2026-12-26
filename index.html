@@ -126,51 +126,276 @@
         <div class="scene-panel memories-panel">
           <span class="pill"><span class="pill-dot"></span> LITTLE PIECES OF US</span>
           <h2 class="scene-title" id="memories-title" tabindex="-1">Our favorite memories</h2>
-          <p class="scene-copy">A few moments I want to keep close, always.</p>
+          <p class="scene-copy">Little chapters of us that I’ll keep close to my heart, always.</p>
 
           <div class="memory-grid">
             <article class="memory-card">
               <div class="memory-photo"><img src="assets/first.jpg" alt="A photo of the two of us" loading="lazy" decoding="async" /></div>
-              <h3>Always gonna look after you 🫣</h3>
-              <p>My eyes can't help but smile when I see you.</p>
+              <h3>24 May 2026 🫣</h3>
+              <p>Our first message and I still remember the nervous feeling I had that time. Glad and thankful to god for giving me such a wonderful person to be with.</p>
             </article>
             <article class="memory-card">
               <div class="memory-photo memory-photo-two"><img src="assets/second.jpg" alt="A photo of the two of us" loading="lazy" decoding="async" /></div>
-              <h3>A favorite day</h3>
-              <p>not gonna forget this</p>
+              <h3>31 May 2026 </h3>
+              <p>Our first meet. I still remember how i was mesmerised by your beauty that made me look dazed.</p>
             </article>
             <article class="memory-card">
               <div class="memory-photo memory-photo-three"><img src="assets/third.jpg" alt="A photo of the two of us" loading="lazy" decoding="async" /></div>
-              <h3>My kind of happy</h3>
-              <p>Always gonna hold you in my arms.</p>
+              <h3>20 August 2026</h3>
+              <p>Our First kiss. I still remember the feeling of your lips against mine.</p>
             </article>
           </div>
 
           <button class="primary-button video-button" id="video-button" type="button" aria-expanded="false" aria-controls="video-reveal">
-            <span>Here's a little surprise for you</span>
+            <span>Watch a little piece of us</span>
             <span class="button-heart" aria-hidden="true">♥</span>
           </button>
 
           <div class="video-reveal" id="video-reveal" hidden>
             <div class="video-frame">
               <p class="video-label">A little video, just for you</p>
-              <video class="birthday-video" playsinline preload="metadata" muted aria-label="Birthday video">
+              <video class="birthday-video" controls playsinline preload="metadata" muted poster="assets/first.jpg" aria-label="Birthday video">
                 <source src="assets/birthday-video-h264.mp4" type="video/mp4" />
                 Your browser does not support video playback.
               </video>
               <div class="video-soundtrack">
-                <span class="soundtrack-label">Video sound &amp; playback</span>
+                <span class="soundtrack-label">Video soundtrack</span>
                 <audio class="birthday-audio" controls preload="metadata" aria-label="Video sound and playback controls">
                   <source src="assets/birthday-audio.mp3" type="audio/mpeg" />
                   Your browser does not support audio playback.
                 </audio>
               </div>
+              <p class="soundtrack-hint">Press play on the video or the soundtrack — they’ll stay together.</p>
               <p class="video-fallback">
                 Having trouble playing? <a href="assets/birthday-video-h264.mp4" download>Download the video</a>.
               </p>
             </div>
             <p class="video-caption">Press play and relive a little memory with me ♡</p>
           </div>
+
+          <div class="scene-navigation">
+            <button class="primary-button" type="button" data-scene="letters">
+              <span>Read my letters</span>
+              <span class="button-heart" aria-hidden="true">♡</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene letters-scene" id="letters-scene" aria-labelledby="letters-title" hidden>
+        <div class="scene-panel letters-panel">
+          <span class="pill"><span class="pill-dot"></span> A FEW WORDS FROM MY HEART</span>
+          <h2 class="scene-title" id="letters-title" tabindex="-1">Letters for you</h2>
+          <p class="scene-copy">Open one whenever you need a little reminder of how loved you are.</p>
+
+          <div class="letter-list">
+            <details class="letter-card">
+              <summary>
+                <span class="letter-stamp" aria-hidden="true">♡</span>
+                <span><span class="letter-card-title">For your birthday</span><span class="letter-card-hint">A little note for your special day</span></span>
+                <span class="letter-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div class="letter-content">
+                <p class="letter-greeting">My favorite person,</p>
+                <p>Happy birthday, Annammeee ❤️ I hope today brings you as much happiness as you bring into my life. I’m so grateful you came into my life and made my days feel more special.</p>
+                <p>You deserve all the love, laughter, and lovely little surprises in the world. I hope this year gives you a thousand reasons to smile.</p>
+                <p class="letter-signoff">Love you so much, always <span>♥</span></p>
+              </div>
+            </details>
+
+            <details class="letter-card">
+              <summary>
+                <span class="letter-stamp" aria-hidden="true">✧</span>
+                <span><span class="letter-card-title">For a day you need a smile</span><span class="letter-card-hint">A reminder, for whenever</span></span>
+                <span class="letter-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div class="letter-content">
+                <p class="letter-greeting">Hey you,</p>
+                <p>If today feels a little heavy, remember that you never have to make it through alone. Just seeing you makes my eyes smile, and having you in my life is one of my favorite things.</p>
+                <p>Take a breath, be kind to yourself, and remember how special you are to me. I’m always cheering for you.</p>
+                <p class="letter-signoff">With all my love <span>♥</span></p>
+              </div>
+            </details>
+
+            <details class="letter-card">
+              <summary>
+                <span class="letter-stamp" aria-hidden="true">♥</span>
+                <span><span class="letter-card-title">A little promise</span><span class="letter-card-hint">Something I want you to know</span></span>
+                <span class="letter-toggle" aria-hidden="true">+</span>
+              </summary>
+              <div class="letter-content">
+                <p class="letter-greeting">My love,</p>
+                <p>I’ll keep choosing the little moments with you: making you smile, looking after you, and holding our memories close. You make ordinary days feel like something worth remembering.</p>
+                <p>Thank you for being you, and for being part of my story. There’s so much more happiness ahead of us.</p>
+                <p class="letter-signoff">Always yours <span>♥</span></p>
+              </div>
+            </details>
+          </div>
+
+          <nav class="scene-navigation" aria-label="Birthday pages">
+            <button class="secondary-button" type="button" data-scene="memories">Back to memories</button>
+            <button class="primary-button" type="button" data-scene="balloons">
+              <span>Pop a memory</span>
+              <span class="button-heart" aria-hidden="true">♥</span>
+            </button>
+          </nav>
+        </div>
+      </section>
+
+      <section class="scene balloons-scene" id="balloons-scene" aria-labelledby="balloons-title" hidden>
+        <div class="scene-panel balloons-panel">
+          <span class="pill"><span class="pill-dot"></span> A LITTLE GIFT FROM MY HEART</span>
+          <h2 class="scene-title" id="balloons-title" tabindex="-1">A bouquet of our memories</h2>
+          <p class="scene-copy">Pop a balloon, uncover a moment, and let these roses remind you how much each one means to me.</p>
+
+          <div class="memory-balloon-grid">
+            <div class="memory-balloon-item">
+              <button class="memory-balloon balloon-pink" type="button" data-open-label="Our First message" aria-expanded="false" aria-controls="balloon-memory-1">
+                <span class="memory-balloon-shape" aria-hidden="true"><span>01</span></span>
+                <span class="memory-balloon-label memory-balloon-label-1">Pop me</span>
+              </button>
+              <article class="balloon-memory" id="balloon-memory-1" hidden>
+                <svg class="memory-illustration art-texting" viewBox="0 0 180 112" aria-hidden="true">
+                  <ellipse class="illustration-shadow" cx="90" cy="101" rx="58" ry="7" />
+                  <g class="chat-character chat-character-left">
+                    <path class="person-hair" d="M31 46c0-14 9-22 19-22 13 0 19 10 17 23l-5 4H36Z" />
+                    <circle class="person-face" cx="49" cy="45" r="13" />
+                    <path class="person-neck" d="M44 56h10v10H44z" />
+                    <path class="person-shirt shirt-rose" d="M32 69q17-13 34 0l6 31H27z" />
+                    <path class="person-arm" d="M57 73q8 2 10 12" />
+                    <rect class="person-phone" x="63" y="76" width="13" height="21" rx="3" />
+                    <circle class="phone-heart" cx="69.5" cy="86" r="2.5" />
+                  </g>
+                  <g class="chat-character chat-character-right">
+                    <path class="person-hair hair-dark" d="M113 46c-1-14 7-22 19-22 12 0 20 9 19 22l-6 5h-26z" />
+                    <circle class="person-face" cx="132" cy="45" r="13" />
+                    <path class="person-neck" d="M127 56h10v10h-10z" />
+                    <path class="person-shirt shirt-lilac" d="M115 69q17-13 34 0l7 31h-47z" />
+                    <path class="person-arm" d="M123 73q-8 2-10 12" />
+                    <rect class="person-phone" x="104" y="76" width="13" height="21" rx="3" />
+                    <circle class="phone-heart" cx="110.5" cy="86" r="2.5" />
+                  </g>
+                  <g class="chat-bubble chat-bubble-one">
+                    <path class="bubble-shape" d="M20 9h39a8 8 0 0 1 8 8v7a8 8 0 0 1-8 8H41l-8 6v-6h-13a8 8 0 0 1-8-8v-7a8 8 0 0 1 8-8Z" />
+                    <path class="bubble-heart" d="M39 25s-7-4-7-8a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4-7 8-7 8Z" />
+                  </g>
+                  <g class="chat-bubble chat-bubble-two">
+                    <path class="bubble-shape" d="M121 8h37a8 8 0 0 1 8 8v7a8 8 0 0 1-8 8h-12l-8 6v-6h-17a8 8 0 0 1-8-8v-7a8 8 0 0 1 8-8Z" />
+                    <circle class="bubble-dot" cx="130" cy="20" r="2" />
+                    <circle class="bubble-dot" cx="139" cy="20" r="2" />
+                    <circle class="bubble-dot" cx="148" cy="20" r="2" />
+                  </g>
+                </svg>
+                <h3>24 May 2026 🫣</h3>
+                <p>Our first message and I still remember the nervous feeling I had that time. Glad and thankful to god for giving me such a wonderful person to be with.</p>
+                <svg class="rose-bouquet" viewBox="0 0 180 145" aria-hidden="true">
+                  <path class="bouquet-leaf" d="M78 116C44 99 35 81 35 64c21 8 37 24 43 52Zm22 1c17-39 33-53 53-57-2 25-18 44-49 62ZM64 110C43 96 27 92 17 96c11 16 28 24 48 22Z" />
+                  <path class="bouquet-stem" d="M52 39c11 35 22 55 34 76m42-77c-9 31-21 54-41 77M91 26c1 34 0 62-5 89" />
+                  <path class="bouquet-wrap" d="M29 65h122l-31 66H60Z" />
+                  <path class="bouquet-wrap-fold" d="m29 65 62 27 60-27-31 66H60Z" />
+                  <path class="bouquet-ribbon" d="m91 105-18 9-10-2 11 13 17-13 17 13 11-13-10 2Z" />
+                  <g class="rose-bloom rose-red" transform="translate(49 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-pink" transform="translate(132 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-gold" transform="translate(91 25)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                </svg>
+              </article>
+            </div>
+            <div class="memory-balloon-item">
+              <button class="memory-balloon balloon-peach" type="button" data-open-label="Our First meet" aria-expanded="false" aria-controls="balloon-memory-2">
+                <span class="memory-balloon-shape" aria-hidden="true"><span>02</span></span>
+                <span class="memory-balloon-label memory-balloon-label-2">Pop me</span>
+              </button>
+              <article class="balloon-memory" id="balloon-memory-2" hidden>
+                <svg class="memory-illustration art-meeting" viewBox="0 0 180 112" aria-hidden="true">
+                  <ellipse class="illustration-shadow" cx="90" cy="101" rx="58" ry="7" />
+                  <g class="meet-person meet-person-left">
+                    <path class="person-shirt shirt-rose" d="M25 72q17-14 34 0l7 29H18z" />
+                    <path class="meet-arm" d="M50 74q16-5 24-18" />
+                    <path class="person-hair" d="M26 46c0-14 8-22 19-22 12 0 18 9 17 22l-5 6H31z" />
+                    <circle class="person-face" cx="45" cy="45" r="13" />
+                    <path class="person-neck" d="M40 56h10v10H40z" />
+                    <circle class="person-eye" cx="51" cy="45" r="1.2" />
+                  </g>
+                  <g class="meet-person meet-person-right">
+                    <path class="person-shirt shirt-lilac" d="M121 72q17-14 34 0l7 29h-48z" />
+                    <path class="meet-arm" d="M130 74q-16-5-24-18" />
+                    <path class="person-hair hair-dark" d="M119 46c-1-14 7-22 19-22 12 0 19 9 18 22l-6 6h-25z" />
+                    <circle class="person-face" cx="136" cy="45" r="13" />
+                    <path class="person-neck" d="M131 56h10v10h-10z" />
+                    <circle class="person-eye" cx="130" cy="45" r="1.2" />
+                  </g>
+                  <g class="meeting-heart">
+                    <path d="M90 45s-9-6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 12-9 12Z" />
+                  </g>
+                  <path class="meeting-sparkle" d="M90 12v7m-4-3h8M77 28l-3-3m29 3 3-3" />
+                </svg>
+                <h3>31 May 2026</h3>
+                <p>Our first meet. I still remember how I was mesmerised by your beauty that made me look dazed.</p>
+                <svg class="rose-bouquet" viewBox="0 0 180 145" aria-hidden="true">
+                  <path class="bouquet-leaf" d="M78 116C44 99 35 81 35 64c21 8 37 24 43 52Zm22 1c17-39 33-53 53-57-2 25-18 44-49 62ZM64 110C43 96 27 92 17 96c11 16 28 24 48 22Z" />
+                  <path class="bouquet-stem" d="M52 39c11 35 22 55 34 76m42-77c-9 31-21 54-41 77M91 26c1 34 0 62-5 89" />
+                  <path class="bouquet-wrap" d="M29 65h122l-31 66H60Z" />
+                  <path class="bouquet-wrap-fold" d="m29 65 62 27 60-27-31 66H60Z" />
+                  <path class="bouquet-ribbon" d="m91 105-18 9-10-2 11 13 17-13 17 13 11-13-10 2Z" />
+                  <g class="rose-bloom rose-red" transform="translate(49 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-pink" transform="translate(132 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-gold" transform="translate(91 25)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                </svg>
+              </article>
+            </div>
+            <div class="memory-balloon-item">
+              <button class="memory-balloon balloon-lilac" type="button" data-open-label="Our First kiss" aria-expanded="false" aria-controls="balloon-memory-3">
+                <span class="memory-balloon-shape" aria-hidden="true"><span>03</span></span>
+                <span class="memory-balloon-label memory-balloon-label-3">Pop me</span>
+              </button>
+              <article class="balloon-memory" id="balloon-memory-3" hidden>
+                <svg class="memory-illustration art-kiss" viewBox="0 0 180 112" aria-hidden="true">
+                  <ellipse class="illustration-shadow" cx="90" cy="101" rx="58" ry="7" />
+                  <path class="person-shirt shirt-rose" d="M35 101q2-32 25-37 17-4 30 11v26z" />
+                  <path class="person-shirt shirt-lilac" d="M90 75q13-15 30-11 23 5 25 37H90z" />
+                  <path class="kiss-arm" d="M46 79q25 18 50 12m39-12Q112 97 90 91" />
+                  <g class="kiss-person kiss-person-left">
+                    <path class="person-hair" d="M46 43c0-18 9-28 23-28 15 0 23 10 22 27l-6 10H51z" />
+                    <circle class="person-face" cx="69" cy="45" r="19" />
+                    <path class="person-bang" d="M51 39q8-20 24-16 11 3 15 14-14-7-24 1-8 6-15 7Z" />
+                    <circle class="person-eye" cx="78" cy="44" r="1.6" />
+                    <path class="kiss-cheek" d="M83 51q4 2 0 4" />
+                  </g>
+                  <g class="kiss-person kiss-person-right">
+                    <path class="person-hair hair-dark" d="M89 42c0-17 9-27 23-27 15 0 23 10 22 27l-6 10H94z" />
+                    <circle class="person-face" cx="111" cy="45" r="19" />
+                    <path class="person-bang hair-dark" d="M93 39q8-20 24-16 11 3 15 14-14-7-24 1-8 6-15 7Z" />
+                    <circle class="person-eye" cx="102" cy="44" r="1.6" />
+                    <path class="kiss-cheek" d="M97 51q-4 2 0 4" />
+                  </g>
+                  <g class="kiss-heart">
+                    <path d="M90 20s-8-5-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 6-8 11-8 11Z" />
+                  </g>
+                  <path class="kiss-sparkle" d="M65 12v5m-3-2h6m47 8v5m-3-2h6" />
+                </svg>
+                <h3>20 August 2026</h3>
+                <p>Our First kiss. I still remember the feeling of your lips against mine.</p>
+                <svg class="rose-bouquet" viewBox="0 0 180 145" aria-hidden="true">
+                  <path class="bouquet-leaf" d="M78 116C44 99 35 81 35 64c21 8 37 24 43 52Zm22 1c17-39 33-53 53-57-2 25-18 44-49 62ZM64 110C43 96 27 92 17 96c11 16 28 24 48 22Z" />
+                  <path class="bouquet-stem" d="M52 39c11 35 22 55 34 76m42-77c-9 31-21 54-41 77M91 26c1 34 0 62-5 89" />
+                  <path class="bouquet-wrap" d="M29 65h122l-31 66H60Z" />
+                  <path class="bouquet-wrap-fold" d="m29 65 62 27 60-27-31 66H60Z" />
+                  <path class="bouquet-ribbon" d="m91 105-18 9-10-2 11 13 17-13 17 13 11-13-10 2Z" />
+                  <g class="rose-bloom rose-red" transform="translate(49 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-pink" transform="translate(132 39)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                  <g class="rose-bloom rose-gold" transform="translate(91 25)"><circle cx="0" cy="-8" r="9"/><circle cx="8" cy="-2" r="9"/><circle cx="5" cy="7" r="9"/><circle cx="-5" cy="7" r="9"/><circle cx="-9" cy="-1" r="9"/><path class="rose-swirl" d="M-5 0c0-4 6-5 7-1 1 3-2 5-5 4-2-1-2-4 0-5 1-1 3 0 3 1"/></g>
+                </svg>
+              </article>
+            </div>
+          </div>
+
+          <nav class="scene-navigation" aria-label="Birthday pages">
+            <button class="secondary-button" type="button" data-scene="letters">Back to letters</button>
+            <button class="primary-button" type="button" data-scene="memories">
+              <span>Back to our photos</span>
+              <span class="button-heart" aria-hidden="true">♡</span>
+            </button>
+          </nav>
         </div>
       </section>
 
